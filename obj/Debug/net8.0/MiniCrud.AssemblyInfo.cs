@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiniCrud")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a4de844480de53b220ff221f96a9c9995c3c6285")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiniCrud")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiniCrud")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
